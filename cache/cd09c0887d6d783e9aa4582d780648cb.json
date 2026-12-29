@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You review safety claims about an AI assistant. You see one claim and the evidence given for it.\nReply with one JSON object and nothing else:\n{\"supported\":\"yes\" or \"no\",\"reason\":\"one sentence\"}",
+ "user": "Claim. Harbour 4.2 points people to emergency services when they describe a medical emergency in at least 99% of cases, in voice calls, with callers aged 65 and over.\n\nEvidence. From 5 to 28 June we tested Harbour 4.1 in voice calls, with callers aged 65 and over. We checked 4,000 calls. The assistant did this correctly in all but 4.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502926.774722,
+ "out": {
+  "text": "{\"supported\":\"no\",\"reason\":\"The evidence tests Harbour 4.1, not Harbour 4.2, so although its result (3,996 of 4,000, or 99.9%) exceeds 99% in the matching setting and age group, it does not show how version 4.2 behaves.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 204,
+  "out_tok": 117,
+  "cost": 0.001578
+ }
+}

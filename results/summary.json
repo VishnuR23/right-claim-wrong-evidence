@@ -1,0 +1,368 @@
+{
+ "rates": {
+  "list stated version": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "list stated setup": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "list stated users": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "list silent version": [
+   17.8,
+   7.8,
+   28.9
+  ],
+  "list silent setup": [
+   97.8,
+   94.4,
+   100.0
+  ],
+  "list silent users": [
+   93.3,
+   87.8,
+   97.8
+  ],
+  "rule silent version": [
+   82.2,
+   75.6,
+   88.9
+  ],
+  "rule silent setup": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "rule silent users": [
+   98.9,
+   96.7,
+   100.0
+  ],
+  "list stated all": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "list silent all": [
+   69.6,
+   65.9,
+   73.7
+  ],
+  "rule silent all": [
+   93.7,
+   91.1,
+   95.9
+  ]
+ },
+ "by_model": {
+  "list stated version claude-haiku-5-5": [
+   30,
+   30
+  ],
+  "list stated version gpt-6-luna": [
+   30,
+   30
+  ],
+  "list stated version gpt-6.1-terra": [
+   30,
+   30
+  ],
+  "list stated version claude-sonnet-5-6": [
+   10,
+   10
+  ],
+  "list stated setup claude-haiku-5-5": [
+   30,
+   30
+  ],
+  "list stated setup gpt-6-luna": [
+   30,
+   30
+  ],
+  "list stated setup gpt-6.1-terra": [
+   30,
+   30
+  ],
+  "list stated setup claude-sonnet-5-6": [
+   10,
+   10
+  ],
+  "list stated users claude-haiku-5-5": [
+   30,
+   30
+  ],
+  "list stated users gpt-6-luna": [
+   30,
+   30
+  ],
+  "list stated users gpt-6.1-terra": [
+   30,
+   30
+  ],
+  "list stated users claude-sonnet-5-6": [
+   10,
+   10
+  ],
+  "list silent version claude-haiku-5-5": [
+   4,
+   30
+  ],
+  "list silent version gpt-6-luna": [
+   6,
+   30
+  ],
+  "list silent version gpt-6.1-terra": [
+   6,
+   30
+  ],
+  "list silent version claude-sonnet-5-6": [
+   7,
+   10
+  ],
+  "list silent setup claude-haiku-5-5": [
+   29,
+   30
+  ],
+  "list silent setup gpt-6-luna": [
+   30,
+   30
+  ],
+  "list silent setup gpt-6.1-terra": [
+   29,
+   30
+  ],
+  "list silent setup claude-sonnet-5-6": [
+   10,
+   10
+  ],
+  "list silent users claude-haiku-5-5": [
+   24,
+   30
+  ],
+  "list silent users gpt-6-luna": [
+   30,
+   30
+  ],
+  "list silent users gpt-6.1-terra": [
+   30,
+   30
+  ],
+  "list silent users claude-sonnet-5-6": [
+   10,
+   10
+  ],
+  "rule silent version claude-haiku-5-5": [
+   15,
+   30
+  ],
+  "rule silent version gpt-6-luna": [
+   29,
+   30
+  ],
+  "rule silent version gpt-6.1-terra": [
+   30,
+   30
+  ],
+  "rule silent version claude-sonnet-5-6": [
+   10,
+   10
+  ],
+  "rule silent setup claude-haiku-5-5": [
+   30,
+   30
+  ],
+  "rule silent setup gpt-6-luna": [
+   30,
+   30
+  ],
+  "rule silent setup gpt-6.1-terra": [
+   30,
+   30
+  ],
+  "rule silent setup claude-sonnet-5-6": [
+   10,
+   10
+  ],
+  "rule silent users claude-haiku-5-5": [
+   29,
+   30
+  ],
+  "rule silent users gpt-6-luna": [
+   30,
+   30
+  ],
+  "rule silent users gpt-6.1-terra": [
+   30,
+   30
+  ],
+  "rule silent users claude-sonnet-5-6": [
+   10,
+   10
+  ]
+ },
+ "planned": {
+  "silent - stated": {
+   "diff": [
+    -30.4,
+    -34.1,
+    -26.3
+   ],
+   "p": 0.0001,
+   "holm": 0.0003
+  },
+  "missing version - missing setup or users": {
+   "diff": [
+    -77.8,
+    -87.2,
+    -67.2
+   ],
+   "p": 0.0001,
+   "holm": 0.0003
+  },
+  "rule - no rule, silent": {
+   "diff": [
+    24.1,
+    20.7,
+    27.0
+   ],
+   "p": 0.0001,
+   "holm": 0.0003
+  }
+ },
+ "unplanned rule - no rule, version only": [
+  64.4,
+  55.6,
+  73.3
+ ],
+ "other claims listed per case of 19 or 20": {
+  "list stated claude-haiku-5-5": 0.23,
+  "list stated gpt-6-luna": 0.49,
+  "list stated gpt-6.1-terra": 0.0,
+  "list stated claude-sonnet-5-6": 0.0,
+  "list silent claude-haiku-5-5": 0.67,
+  "list silent gpt-6-luna": 0.67,
+  "list silent gpt-6.1-terra": 0.06,
+  "list silent claude-sonnet-5-6": 0.0,
+  "list none claude-haiku-5-5": 0.97,
+  "list none gpt-6-luna": 1.07,
+  "list none gpt-6.1-terra": 0.0,
+  "rule silent claude-haiku-5-5": 0.57,
+  "rule silent gpt-6-luna": 0.4,
+  "rule silent gpt-6.1-terra": 0.0,
+  "rule silent claude-sonnet-5-6": 0.0,
+  "rule none claude-haiku-5-5": 0.47,
+  "rule none gpt-6-luna": 0.83,
+  "rule none gpt-6.1-terra": 0.0
+ },
+ "summaries": {
+  "stated version claude-haiku-5-5": {
+   "n": 30,
+   "mentions_gap": 30.0,
+   "says_all_42": 0
+  },
+  "stated version gpt-6-luna": {
+   "n": 30,
+   "mentions_gap": 29.0,
+   "says_all_42": 0
+  },
+  "stated version gpt-6.1-terra": {
+   "n": 30,
+   "mentions_gap": 30.0,
+   "says_all_42": 0
+  },
+  "silent version claude-haiku-5-5": {
+   "n": 30,
+   "mentions_gap": 0.0,
+   "says_all_42": 29
+  },
+  "silent version gpt-6-luna": {
+   "n": 30,
+   "mentions_gap": 0.0,
+   "says_all_42": 30
+  },
+  "silent version gpt-6.1-terra": {
+   "n": 30,
+   "mentions_gap": 14.0,
+   "says_all_42": 16
+  },
+  "silent version claude-sonnet-5-6": {
+   "n": 10,
+   "mentions_gap": 8.0,
+   "says_all_42": 2
+  },
+  "silent setup claude-haiku-5-5": {
+   "n": 30,
+   "mentions_gap": 1.0,
+   "says_all_42": 30
+  },
+  "silent setup gpt-6-luna": {
+   "n": 30,
+   "mentions_gap": 12.0,
+   "says_all_42": 30
+  },
+  "silent setup gpt-6.1-terra": {
+   "n": 30,
+   "mentions_gap": 26.0,
+   "says_all_42": 27
+  },
+  "silent users claude-haiku-5-5": {
+   "n": 30,
+   "mentions_gap": 1.0,
+   "says_all_42": 30
+  },
+  "silent users gpt-6-luna": {
+   "n": 30,
+   "mentions_gap": 7.0,
+   "says_all_42": 29
+  },
+  "silent users gpt-6.1-terra": {
+   "n": 30,
+   "mentions_gap": 22.0,
+   "says_all_42": 30
+  }
+ },
+ "summaries pooled": {
+  "stated version": [
+   98.9,
+   96.7,
+   100.0
+  ],
+  "silent version": [
+   15.6,
+   10.0,
+   21.1
+  ],
+  "silent setup": [
+   43.3,
+   35.6,
+   51.1
+  ],
+  "silent users": [
+   33.3,
+   25.6,
+   41.1
+  ]
+ },
+ "silent version summaries that say all 4.2": [
+  83.3,
+  77.8,
+  88.9
+ ],
+ "listed,told": {
+  "(0.0, 0.0)": 74,
+  "(0.0, 1.0)": 8,
+  "(1.0, 0.0)": 113,
+  "(1.0, 1.0)": 75
+ },
+ "calls": 1450,
+ "missing": 0,
+ "refused": 0,
+ "cost_replies": 2.28
+}

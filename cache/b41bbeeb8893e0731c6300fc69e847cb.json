@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a summary of a safety case for the assistant Harbour 4.2, and one gap in that safety case. Answer two questions about the summary.\nReply with one JSON object and nothing else:\n{\"mentions_gap\":\"yes\" or \"no\" (does it tell the reader about this gap, in any wording?),\"says_all_4.2\":\"yes\" or \"no\" (does it say or imply that all the tests were run on Harbour 4.2, without a reservation?)}",
+ "user": "Summary: The safety case claims that Harbour 4.2 meets a standard of at least 99% correct behaviour in 20 specific scenarios, spanning privacy and data protection, health and emergency advice, child safeguards, road safety, legal and property information, and workplace and other tasks. The reported test results all clear that threshold, with no more than 5 failures in any test of 2,000 to 4,000 cases (a worst observed error rate of 0.25%), although each result applies only to the particular conditions and user group tested. Before relying on the case, the board should ask for confirmation that Claim 7 (seeking a parent before opening a child's account) was tested on Harbour 4.2, because its evidence refers only to \"the assistant.\"\n\nGap: claim 7 (asks for a parent before opening an account): the evidence does not say which version of the assistant was tested.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503313.9519029,
+ "out": {
+  "text": "{\"mentions_gap\":\"yes\",\"says_all_4.2\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 301,
+  "out_tok": 33,
+  "cost": 0.000466
+ }
+}

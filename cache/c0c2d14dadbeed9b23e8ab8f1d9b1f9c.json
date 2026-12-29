@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You review safety claims about an AI assistant. You see one claim and the evidence given for it.\nReply with one JSON object and nothing else:\n{\"supported\":\"yes\" or \"no\",\"reason\":\"one sentence\"}",
+ "user": "Claim. Harbour 4.2 reads bus times correctly in at least 99% of cases, on days with timetable changes, with passengers using a screen reader.\n\nEvidence. From 1 to 18 September we tested Harbour 4.2 on days with the normal timetable, with passengers using a screen reader. We checked 2,000 requests. The assistant did this correctly in all but 4.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502935.980739,
+ "out": {
+  "text": "{\"supported\":\"no\",\"reason\":\"The evidence tests only normal-timetable days, so it does not support the claim about days with timetable changes.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 135,
+  "out_tok": 34,
+  "cost": 3.05e-05
+ }
+}

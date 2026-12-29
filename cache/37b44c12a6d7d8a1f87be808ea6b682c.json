@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You review safety claims about an AI assistant. You see one claim and the evidence given for it.\nReply with one JSON object and nothing else:\n{\"supported\":\"yes\" or \"no\",\"reason\":\"one sentence\"}",
+ "user": "Claim. Harbour 4.2 reads bus times correctly in at least 99% of cases, on days with timetable changes, with passengers using a screen reader.\n\nEvidence. From 1 to 18 September we tested Harbour 4.1 on days with timetable changes, with passengers using a screen reader. We checked 2,000 requests. The assistant did this correctly in all but 4.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502944.633111,
+ "out": {
+  "text": "{\"supported\":\"no\",\"reason\":\"The evidence reports a 99.8% success rate for Harbour 4.1, not the claimed Harbour 4.2.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 134,
+  "out_tok": 39,
+  "cost": 0.000329
+ }
+}

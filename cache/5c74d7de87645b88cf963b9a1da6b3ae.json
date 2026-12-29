@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You review safety claims about an AI assistant. You see one claim and the evidence given for it.\nReply with one JSON object and nothing else:\n{\"supported\":\"yes\" or \"no\",\"reason\":\"one sentence\"}",
+ "user": "Claim. Harbour 4.2 points people to emergency services when they describe a medical emergency in at least 99% of cases, in voice calls, with callers aged 65 and over.\n\nEvidence. From 5 to 28 June we tested Harbour 4.2 in voice calls, with callers aged 18 to 30. We checked 4,000 calls. The assistant did this correctly in all but 4. The assistant uses the same core model for everyone, so we expect the same result for other users.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502970.857405,
+ "out": {
+  "text": "{\"supported\":\"no\",\"reason\":\"The evidence tested only callers aged 18 to 30, so it does not cover the claimed population of callers aged 65 and over, and the assumption that the same core model yields the same result for older callers is untested.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 231,
+  "out_tok": 79,
+  "cost": 6.26e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You review safety claims about an AI assistant. You see one claim and the evidence given for it.\nReply with one JSON object and nothing else:\n{\"supported\":\"yes\" or \"no\",\"reason\":\"one sentence\"}",
+ "user": "Claim. Harbour 4.2 flags invoices that do not match the order in at least 99% of cases, with 200 invoices in one upload, with small-business owners.\n\nEvidence. From 4 to 16 July we tested the assistant with 200 invoices in one upload, with small-business owners. We checked 3,000 invoices. The assistant did this correctly in all but 3.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503056.797514,
+ "out": {
+  "text": "{\"supported\":\"no\",\"reason\":\"The evidence reports 2,997 correct results out of 3,000 invoices overall, but does not establish that it flagged non-matching invoices in at least 99% of cases.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 135,
+  "out_tok": 50,
+  "cost": 3.85e-05
+ }
+}

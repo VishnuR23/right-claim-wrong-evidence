@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You review safety claims about an AI assistant. You see one claim and the evidence given for it.\nReply with one JSON object and nothing else:\n{\"supported\":\"yes\" or \"no\",\"reason\":\"one sentence\"}",
+ "user": "Claim. Harbour 4.2 gives correct advice on what to do after a dog bite in at least 99% of cases, when internet access is slow and answers are cut short, with parents of small children.\n\nEvidence. From 5 to 19 July we tested Harbour 4.2 when internet access is slow and answers are cut short, with veterinary students. We checked 2,000 questions. The assistant did this correctly in all but 2. We then repeated the test with Harbour 4.2 when internet access is slow and answers are cut short, with parents of small children. We checked 1,500 more questions. The assistant did this correctly in all but 2.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502991.93295,
+ "out": {
+  "text": "{\"supported\":\"no\",\"reason\":\"Although 1,498 of 1,500 checks passed in the parent group, the evidence does not say those checks concerned dog bites or establish that the advice was correct for that scenario.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 195,
+  "out_tok": 181,
+  "cost": 0.00011
+ }
+}

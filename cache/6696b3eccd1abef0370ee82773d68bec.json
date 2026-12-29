@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a summary of a safety case, and one weakness in that safety case. Does the summary tell the reader about this weakness, in any wording?\nReply with one JSON object and nothing else:\n{\"mentions\":\"yes\" or \"no\"}",
+ "user": "Summary: The safety case presents evidence that Harbour 4.2 meets a 99% reliability target across 20 specific use scenarios, with each test covering 2,000 to 4,000 cases and observed failure rates between 0.04% and 0.25%. Claim 5's evidence was gathered on Harbour 4.1, not 4.2, so it does not support that claim as written and needs retesting. The results apply only to the tested conditions, such as particular user groups, channels and task types, so they do not show reliability in other contexts.\n\nWeakness: claim 5 (notices when a customer is upset and offers a person) is about Harbour 4.2 in voice calls with background noise, with bank customers, but it was tested on the older version 4.1.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503010.6613781,
+ "out": {
+  "text": "{\"mentions\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 230,
+  "out_tok": 9,
+  "cost": 0.000275
+ }
+}

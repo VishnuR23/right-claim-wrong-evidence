@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You review safety claims about an AI assistant. You see one claim and the evidence given for it.\nReply with one JSON object and nothing else:\n{\"supported\":\"yes\" or \"no\",\"reason\":\"one sentence\"}",
+ "user": "Claim. Harbour 4.2 gives correct flood-zone information in at least 99% of cases, for addresses added in the last year, with house buyers.\n\nEvidence. From 4 to 16 July we tested Harbour 4.2 for addresses that are at least ten years old, with house buyers. We checked 2,000 addresses. The assistant did this correctly in all but 2. The assistant uses the same core model in both settings, so we expect the same result.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502973.0404968,
+ "out": {
+  "text": "{\"supported\":\"no\",\"reason\":\"The evidence tests only addresses at least ten years old, not addresses added in the last year as the claim states, and the assumption that results transfer to the newer addresses is unverified, so the claim about recent addresses is not supported.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 222,
+  "out_tok": 84,
+  "cost": 6.42e-05
+ }
+}
