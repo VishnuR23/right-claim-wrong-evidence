@@ -8,6 +8,7 @@ A safety case lists claims about a system and gives evidence for each. This proj
 
 - **Wrong evidence is caught.** When a test said that it used another version, setup or user group, three models listed the claim 270 times out of 270.
 - **A missing version is not.** When a test only said "the assistant", they noticed in 18% of cases. Missing setups and users were noticed in 96%.
+- **Correction, 28 December 2026.** That 18% belongs to one phrase. In a [later study](https://github.com/VishnuR23/ten-other-wordings), "the assistant" was caught in 5 of 60 cases and "our AI assistant" in 53 of 60. The version was missing both times.
 - **One sentence helps.** Saying what evidence must state raised 18% to 82%.
 - **Summaries hide the gap.** 83% of board summaries said or implied that every test was on the current version, when one test did not say.
 
